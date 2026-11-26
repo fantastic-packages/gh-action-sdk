@@ -28,6 +28,9 @@ runs:
       shell: bash
       id: inputs
 
+    - name: Set up Docker QEMU
+      uses: docker/setup-qemu-action@v4
+
     - env:
         DEBIAN_FRONTEND: noninteractive
       shell: bash
