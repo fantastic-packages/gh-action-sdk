@@ -85,7 +85,7 @@ fi
 
 ALL_CUSTOM_FEEDS=
 
-if [ -z "$NO_REPO_FEEDS" ]; then
+if [ -z "$NO_REPO_FEED" -a -z "$NO_REPO_FEEDS" ]; then
 	echo "src-link $FEEDNAME $feed_dir/" >> feeds.conf
 	ALL_CUSTOM_FEEDS+="$FEEDNAME "
 fi
